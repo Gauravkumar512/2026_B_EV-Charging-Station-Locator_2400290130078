@@ -1,0 +1,18 @@
+test_EP01_below_range (test_station_search.FunctionalTests.test_EP01_below_range) ... ok
+test_EP02_inside_range (test_station_search.FunctionalTests.test_EP02_inside_range) ... ok
+test_EP03_above_range (test_station_search.FunctionalTests.test_EP03_above_range) ... ok
+test_FT01_default_radius (test_station_search.FunctionalTests.test_FT01_default_radius) ... ok
+test_FT02_connector_filter (test_station_search.FunctionalTests.test_FT02_connector_filter) ... ok
+test_FT03_invalid_connector (test_station_search.FunctionalTests.test_FT03_invalid_connector) ... ok
+test_FT04_invalid_latitude (test_station_search.FunctionalTests.test_FT04_invalid_latitude) ... ok
+test_FT05_no_matching_stations (test_station_search.FunctionalTests.test_FT05_no_matching_stations) ... ok
+test_FT06_count_matches_returned_stations (test_station_search.FunctionalTests.test_FT06_count_matches_returned_stations) ... ok
+test_radius_boundaries (test_station_search.FunctionalTests.test_radius_boundaries) ... ok
+test_RT01_default_radius_and_order (test_station_search.RegressionTests.test_RT01_default_radius_and_order) ... ok
+test_RT02_connector_filter (test_station_search.RegressionTests.test_RT02_connector_filter) ... ok
+test_RT03_invalid_radius (test_station_search.RegressionTests.test_RT03_invalid_radius) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.730s
+
+OK

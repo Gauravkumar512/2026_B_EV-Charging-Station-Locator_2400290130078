@@ -1,0 +1,8 @@
+test_RT01_default_radius_and_order (test_station_search.RegressionTests.test_RT01_default_radius_and_order) ... ok
+test_RT02_connector_filter (test_station_search.RegressionTests.test_RT02_connector_filter) ... ok
+test_RT03_invalid_radius (test_station_search.RegressionTests.test_RT03_invalid_radius) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 2.213s
+
+OK

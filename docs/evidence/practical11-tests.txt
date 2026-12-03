@@ -1,0 +1,17 @@
+test_IT01_default_radius_and_distance_order (test_station_search.IntegrationTests.test_IT01_default_radius_and_distance_order) ... ok
+test_IT02_radius_and_connector_together (test_station_search.IntegrationTests.test_IT02_radius_and_connector_together) ... ok
+test_IT03_reject_radius_before_search (test_station_search.IntegrationTests.test_IT03_reject_radius_before_search) ... ok
+test_UT01_default_radius (test_station_search.UnitTests.test_UT01_default_radius) ... ok
+test_UT02_maximum_radius (test_station_search.UnitTests.test_UT02_maximum_radius) ... ok
+test_UT03_one_degree_at_equator (test_station_search.UnitTests.test_UT03_one_degree_at_equator) ... ok
+test_UT04_matching_connector (test_station_search.UnitTests.test_UT04_matching_connector) ... ok
+test_UT05_nonmatching_connector (test_station_search.UnitTests.test_UT05_nonmatching_connector) ... ok
+test_WB01_radius_missing_uses_default (test_station_search.WhiteBoxTests.test_WB01_radius_missing_uses_default) ... ok
+test_WB02_radius_inside_range_is_returned (test_station_search.WhiteBoxTests.test_WB02_radius_inside_range_is_returned) ... ok
+test_WB03_radius_outside_range_is_rejected (test_station_search.WhiteBoxTests.test_WB03_radius_outside_range_is_rejected) ... ok
+test_WB04_nonnumeric_radius_is_rejected (test_station_search.WhiteBoxTests.test_WB04_nonnumeric_radius_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.906s
+
+OK
