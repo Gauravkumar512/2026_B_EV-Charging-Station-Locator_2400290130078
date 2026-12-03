@@ -23,7 +23,7 @@ To author a formal, complete, unambiguous Software Requirement Specification (SR
 # SOFTWARE REQUIREMENT SPECIFICATION (SRS)
 ## Project: EV Charging Station Locator (SmartCharge Locator)
 **Version:** 1.0  
-**Course:** CS311L – Software Engineering and Design Principles  
+**Course:** CS311P – Software Engineering and Design Principles Lab<br>
 
 ---
 

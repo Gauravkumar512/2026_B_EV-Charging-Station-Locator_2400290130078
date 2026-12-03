@@ -31,6 +31,8 @@ While structural diagrams (such as Class Diagrams) illustrate the static archite
 
 This sequence captures the interaction when an EV driver opens the locator map, queries nearby stations, and filters by connector standard.
 
+The diagram shows the planned map, cache, and PostGIS design. The local lab prototype exposes `GET /api/stations` with `lat`, `lon`, optional `radius_km`, and optional `connector`. [Run the local API](../Readme.md#run-the-station-search-api)
+
 ```mermaid
 sequenceDiagram
     autonumber

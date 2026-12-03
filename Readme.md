@@ -7,11 +7,11 @@
 ## 📌 Academic Course & Assessment Information
 
 * **Course Title:** Software Engineering and Design Principles
-* **Course Code:** CS311L
+* **Course Code:** CS311P
 
 ---
 
-## 📑 Lab Assessment Deliverables Matrix (Sessions 1 – 9)
+## 📑 Lab Assessment Deliverables Matrix (Sessions 1–13)
 
 All lab sessions mandated in the assessment curriculum are documented with formal deliverables in the [`docs/`](docs/) directory:
 
@@ -26,10 +26,16 @@ All lab sessions mandated in the assessment curriculum are documented with forma
 | **Session 7** | **UML Sequence & Activity Diagram Modeling**<br/>• Sequence Diagrams: Search, Booking & Hardware Telemetry<br/>• Lifelines, Message Flows & Distributed Redlock<br/>• Activity Diagrams: End-to-End User Booking Workflow & Maintenance | 📄 [`docs/exp7.md`](docs/exp7.md)<br/>*Sequence & Activity Diagrams Report* | Interaction & Workflow Modeling | ✅ Completed |
 | **Session 8** | **Software Design Principles**<br/>• Principles of Modularization (Parnas Criteria)<br/>• Qualitative Coupling & Cohesion Analysis Matrix<br/>• Function-Oriented (SA/SD) vs Object-Oriented Design (OOAD)<br/>• Top-Down vs Bottom-Up Design Synthesis | 📄 [`docs/exp8.md`](docs/exp8.md)<br/>*Software Design Principles Analysis Report* | Software Design Engineering | ✅ Completed |
 | **Session 9** | **Software Architecture Design & Design Patterns**<br/>• Multi-Tier Layered Architecture (4-Tier)<br/>• Hybrid Client-Server (REST + WebSockets)<br/>• Conceptual Microservices Decomposition<br/>• GoF Design Patterns (Singleton, Factory, Adapter, Observer, Strategy) | 📄 [`docs/exp9.md`](docs/exp9.md)<br/>📄 [`docs/architecture.md`](docs/architecture.md)<br/>*System Architecture Blueprint & Report* | System Architecture Planning | ✅ Completed |
+| **Session 10** | **Software Metrics & Complexity Analysis** | [Metrics Calculation Report](docs/exp10.md) | Software Quality Measurement | Report available |
+| **Session 11** | **Unit & Integration Testing** | [Test Case Document](docs/exp11.md) | Software Testing Practices | Tests run |
+| **Session 12** | **Functional & Performance Testing** | [Testing Report](docs/exp12.md) | Quality Assurance Engineering | Tests run |
+| **Session 13** | **Agile Workflow & Project Management** | [Agile Sprint Board](docs/exp13-CS311P.docx) | Agile Industry Workflow | Board available |
 
 ---
 
 ## 📐 System Architecture Overview
+
+The [local station search prototype](#run-the-station-search-api) implements radius and connector filtering. The architecture below describes the broader SmartCharge design.
 
 ```mermaid
 graph TB
@@ -108,6 +114,10 @@ EV-Charging-Station-Locator/
 │   ├── exp7.md                 # Session 7: Sequence & Activity Diagrams
 │   ├── exp8.md                 # Session 8: Software Design Principles Analysis
 │   ├── exp9.md                 # Session 9: Software Architecture & Design Patterns
+│   ├── exp10.md                # Session 10: Software Metrics & Complexity Analysis
+│   ├── exp11.md                # Session 11: Unit & Integration Testing
+│   ├── exp12.md                # Session 12: Functional & Performance Testing
+│   ├── exp13-CS311P.docx       # Session 13: Agile Sprint Board
 │   └── architecture.md         # Master System Architecture Blueprint
 ├── src/
 │   ├── frontend/               # Interactive map UI, components, pages
@@ -139,8 +149,35 @@ EV-Charging-Station-Locator/
 ### 1. Review Documentation Artifacts
 Open any of the markdown files in `docs/` using any Markdown viewer or IDE (VS Code, Antigravity IDE, GitHub Web) to view rendered Mermaid diagrams and complete lab reports.
 
+### Practicals 11–13
+
+- [Practical 11 — Unit and integration test case document](docs/exp11.md)
+- [Practical 12 — Functional and performance testing report](docs/exp12.md)
+- [Practical 13 — Agile sprint board](docs/exp13-CS311P.docx) · [Board preview](docs/evidence/practical13-board.png)
+
+### Run the station search API
+
+From the repository root, use Python 3.11 or later. The API uses the standard library and serves a synthetic station catalog on loopback.
+
+```powershell
+python -m src.backend.server
+```
+
+In a separate terminal, call the endpoint with latitude, longitude and an optional radius or connector.
+
+```powershell
+Invoke-RestMethod 'http://127.0.0.1:8000/api/stations?lat=17.385&lon=78.4867&connector=CCS2'
+```
+
+The radius defaults to 5 km and accepts values greater than 0 through 50 km. Supported connectors are CCS2, Type 2 AC, CHAdeMO, GB/T and Tesla NACS. URL-encode spaces and other reserved characters in the query. Successful responses include the radius, result count and stations ordered by distance. Invalid inputs return HTTP 400 with a JSON error.
+
+```powershell
+python -m unittest discover -s test -v
+python -m test.station_search_benchmark
+```
+
 ---
 
 <p align="center">
-  <i>⚡ Developed with excellence for the CS311L Software Engineering Lab Assessment.</i>
+  <i>⚡ Developed with excellence for the CS311P Software Engineering Lab Assessment.</i>
 </p>

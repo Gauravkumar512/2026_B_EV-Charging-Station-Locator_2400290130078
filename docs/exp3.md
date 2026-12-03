@@ -1,4 +1,4 @@
-# Experiment 3: Software Design Principles
+# Experiment 3: Requirements Engineering and Elicitation
 
 ## Requirements Engineering – Elicitation & Analysis
 
@@ -7,7 +7,7 @@
 ---
 
 ### Aim
-To identify stakeholders, perform structured requirement elicitation for the EV Charging Station Locator using multiple industry-standard techniques (interview simulation, questionnaire design, observation, user personas), formulate functional user stories with acceptance criteria, and document the consolidated Requirement Gathering Report.
+To identify stakeholders, perform structured requirement elicitation for the EV Charging Station Locator using multiple industry-standard techniques (interview simulation, questionnaire design, and user personas), formulate functional user stories with acceptance criteria, and document the consolidated Requirement Gathering Report.
 
 ---
 
@@ -28,7 +28,7 @@ Requirement elicitation is the foundational phase of requirements engineering wh
 
 ### Selected Project & Domain
 * **Project Title:** EV Charging Station Locator
-* **Course Code:** CS311L – Software Engineering and Design Principles
+* **Course Code:** CS311P – Software Engineering and Design Principles
 * **Domain:** Green Energy, Smart Mobility, and Intelligent Transportation Systems (ITS)
 
 ---
@@ -50,13 +50,11 @@ Requirement elicitation is the foundational phase of requirements engineering wh
 ```mermaid
 graph TD
     A["Requirement Elicitation Strategy"] --> B["Qualitative: Stakeholder Interviews"]
-    A --> C["Quantitative: Survey Questionnaire"]
-    A --> D["Direct Observation & Field Testing"]
+    A --> C["Questionnaire Design"]
     A --> E["Empathy Modeling: User Personas"]
     
     B --> F["Uncovers operational edge cases & admin workflows"]
-    C --> G["Identifies feature priority & willingness to pay"]
-    D --> H["Highlights map usability & navigation distractions"]
+    C --> G["Prepares questions for future validation"]
     E --> I["Guides user-centric interface and story mapping"]
 ```
 
@@ -83,31 +81,31 @@ graph TD
 
 ---
 
-### Technique 2: Questionnaire Design & Survey Instrument
+### Technique 2: Questionnaire Design
 
-A 10-point standardized survey was developed and administered to a sample of 120 prospective users (urban commuters, inter-city drivers, fleet operators).
+A draft questionnaire was prepared for urban commuters, intercity drivers, and fleet operators. No survey was conducted.
 
 #### Survey Instrument Details:
 1. **Vehicle Type Owned:** [ ] 2-Wheeler  [ ] 4-Wheeler Passenger  [ ] Commercial Taxi / Fleet
 2. **Charging Frequency per Week:** [ ] 1–2 times  [ ] 3–5 times  [ ] Daily  [ ] Emergency only
 3. **Primary Challenge Encountered (Rank 1-4):**
-   * Occupied stations upon arrival (82% ranked #1)
-   * Broken / non-operational chargers (74% ranked #2)
-   * Connector incompatibility (58% ranked #3)
-   * Lack of transparent pricing (44% ranked #4)
-4. **Desirability of In-App Slot Booking:** (Likert Scale 1-5: 1 = Not Useful, 5 = Essential) -> *Mean Score: 4.7/5*
+   * Occupied stations upon arrival
+   * Broken / non-operational chargers
+   * Connector incompatibility
+   * Lack of transparent pricing
+4. **Desirability of In-App Slot Booking:** (Likert Scale 1-5: 1 = Not Useful, 5 = Essential)
 5. **Preferred Navigation Integration:** [ ] Embedded Map  [ ] Direct launch in Google Maps/Apple Maps  [ ] Both
 6. **Payment Preference:** [ ] UPI / QR  [ ] Credit/Debit Card  [ ] In-app Digital Wallet  [ ] Post-charge Invoice
-7. **Acceptable Reservation Hold Time:** [ ] 10 mins  [ ] 15 mins (Selected by 68%)  [ ] 30 mins
-8. **Need for Amenities Information (Cafes, Restrooms):** [ ] Very High (71%)  [ ] Neutral  [ ] Low
-9. **Willingness to pay a nominal reservation fee (₹10-20):** [ ] Yes (78%)  [ ] No
-10. **Importance of Offline Map Caching:** [ ] High for highway routes (84%)  [ ] Low
+7. **Acceptable Reservation Hold Time:** [ ] 10 mins  [ ] 15 mins  [ ] 30 mins
+8. **Need for Amenities Information (Cafes, Restrooms):** [ ] Very High  [ ] Neutral  [ ] Low
+9. **Willingness to pay a nominal reservation fee (₹10-20):** [ ] Yes  [ ] No
+10. **Importance of Offline Map Caching:** [ ] High for highway routes  [ ] Low
 
 ---
 
-### Technique 3: Field Observation Insights
-* Drivers experience cognitive load when searching for stations while driving; **voice-guided alerts** and **large tap targets** on the UI are critical for safety.
-* Station addresses frequently require exact gate/parking level directions (e.g., "Basement 2, Pillar D4").
+### Design Assumptions to Validate
+* Voice-guided directions and large tap targets could reduce distractions for drivers.
+* Gate, parking level, and bay details could help drivers find chargers inside large sites.
 
 ---
 
@@ -138,7 +136,7 @@ A 10-point standardized survey was developed and administered to a sample of 120
 ---
 
 ### Requirement Gathering Report Summary
-The elicitation process synthesized qualitative interviews, 120 survey responses, and field observations. Key findings mandate:
+The simulated interviews and stakeholder analysis informed these proposed requirements:
 1. High-accuracy geospatial queries with sub-second response times.
 2. Real-time slot locking to prevent double bookings.
 3. Multi-stakeholder role-based access control (User, Operator, Admin).
@@ -147,7 +145,7 @@ The elicitation process synthesized qualitative interviews, 120 survey responses
 ---
 
 ### Observation
-Combining qualitative interviews with quantitative surveys revealed critical operational requirements—such as a 15-minute reservation hold window and connector-specific filtering—that would not have emerged from casual assumption.
+Connector-specific filtering follows from the simulated interviews. The 15-minute hold window is a proposed design choice for preventing double bookings.
 
 ---
 

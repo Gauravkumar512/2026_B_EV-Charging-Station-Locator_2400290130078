@@ -29,7 +29,7 @@ Selecting the right project domain and SDLC framework at the inception stage ens
 
 ### Selected Project & Domain Details
 * **Project Title:** EV Charging Station Locator
-* **Course Code:** CS311L – Software Engineering and Design Principles
+* **Course Code:** CS311P – Software Engineering and Design Principles
 * **Project Domain:** Green Energy, Smart Mobility, and Intelligent Transportation Systems (ITS)
 * **Target Users:** Electric Vehicle (EV) Drivers, Commercial Fleet Operators, Charging Station Operators (CSOs), and City Infrastructure Administrators.
 

@@ -184,7 +184,7 @@ classDiagram
     EVDriver "1" *-- "*" VehicleProfile : owns
     EVDriver "1" --> "*" Booking : creates
     Booking "1" --> "1" ChargingSlot : reserves
-    Booking "1" *-- "1" Payment : requires
+    Booking "1" -- "0..1" Payment : has settlement
     ChargingStation "1" <-- "*" Booking : target_of
     ChargingStation "1" o-- "*" Review : receives
     EVDriver "1" --> "*" Review : writes
@@ -202,7 +202,7 @@ classDiagram
 | **Composition** | `ChargingStation` | `Location` | `1 : 1` | Every physical station has exactly one immutable geospatial coordinate point. |
 | **Aggregation** | `ChargingStation` | `Review` | `1 : 0..*` | Reviews belong to a station, but driver reviews can persist for auditing even if a station temporarily closes. |
 | **Association** | `EVDriver` | `Booking` | `1 : 0..*` | A driver may create multiple historical reservations over time. |
-| **Composition** | `Booking` | `Payment` | `1 : 1` | A reservation record holds exactly one financial settlement record. |
+| **Association** | `Booking` | `Payment` | `1 : 0..1` | A pending booking may have no settlement. A confirmed paid booking has one settlement record, which can be retained for financial audit. |
 
 ---
 

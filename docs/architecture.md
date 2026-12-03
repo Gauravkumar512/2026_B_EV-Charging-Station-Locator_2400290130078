@@ -5,7 +5,7 @@
 ---
 
 ## 📋 Architecture Index & Document Map
-This system architecture document is part of the comprehensive Software Engineering Lab suite for **CS311L – Software Engineering and Design Principles**:
+This system architecture document is part of the comprehensive Software Engineering Lab suite for **CS311P – Software Engineering and Design Principles**:
 
 | Lab Session | Deliverable Document | Focus Area |
 | :--- | :--- | :--- |
@@ -207,6 +207,6 @@ sequenceDiagram
 ---
 
 ## 👥 Student & Course Identification
-* **Course Code:** CS311L – Software Engineering and Design Principles
+* **Course Code:** CS311P – Software Engineering and Design Principles
 * **Project Name:** EV Charging Station Locator
 * **Repository Identifier:** `EV-Charging-Station-Locator`
